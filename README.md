@@ -20,4 +20,4 @@ So sánh ba cách truy xuất (vector, BM25, hybrid-RRF) trong hệ thống hỏ
 - Mọi tham số nằm trong `config.yaml` để tái lập thí nghiệm. Cố định `generation.model` cho mọi lần chạy.
 - Embedding được cache vào `data/emb_cache/`, đổi chunk hay mô hình thì tự tính lại.
 - Chunk chia theo số từ có overlap; bằng chứng nằm vắt ngang hai chunk sẽ bị tính là trượt. Hãy chọn evidence ngắn và ghi nhận hạn chế này trong báo cáo.
-- `src/generate.py` chưa có script chạy toàn bộ: sẽ bổ sung ở bước đánh giá câu trả lời (RQ2, RQ3).
+- `src/generate.py` chưa có script chạy toàn bộ: sẽ bổ sung ở bước đánh giá câu trả lời (RQ2, RQ3). 

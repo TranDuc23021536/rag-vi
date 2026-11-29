@@ -19,9 +19,9 @@ def evaluate(cfg, methods=("bm25", "vector", "hybrid"), ks=(1, 3, 5)):
     for m in methods:
         hits = {k: 0 for k in ks}; rr = 0.0; per_q = []
         for _, row in qs.iterrows():
-            ev = squash(row["evidence"])
+            evs = [squash(e) for e in str(row["evidence"]).split("||") if e.strip()]  # nhiều bằng chứng hợp lệ, ngăn cách bằng ||
             ranked = R.search(m, row["question"], kmax)
-            pos = next((i for i, (c, _) in enumerate(ranked, 1) if ev in squash(c["text"])), None)
+            pos = next((i for i, (c, _) in enumerate(ranked, 1) if any(e in squash(c["text"]) for e in evs)), None)
             for k in ks:
                 hits[k] += int(pos is not None and pos <= k)
             rr += 1.0 / pos if pos else 0.0
