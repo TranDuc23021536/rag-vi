@@ -1,0 +1,16 @@
+CÂU HỎI q024: Thông báo SVNCKH của Trường dẫn điều khoản nào để tính điểm thưởng thành tích nghiên cứu khoa học?
+ĐÁP ÁN: Điều 37 của Quyết định số 3079/QĐ-ĐHQGHN (theo nội dung thông báo; cần đối chiếu với quy chế hiện hành).
+BẰNG CHỨNG: theo quy định tại Điều 37 của Quyết định số 3079/QĐ-ĐHQGHN
+
+--- bm25 ---
+ 1. ĐÚNG [aicongtacSVNCKH-2026#8 tr.2] điểm=15.343 | hệ chuẩn trình bày báo cáo bằng tiếng Anh. 3 Sinh viên tham gia nghiên cứu khoa học đạt giải từ cấp Trường trở lên, được hưởng điểm thưởng thành tích 
+ 2.      [aicongtacSVNCKH-2026#4 tr.2] điểm=12.586 | quá 3 phút. − Chuẩn bị nội dung báo cáo poster trên khổ 0,8m x 1,8m. Sinh viên tự in poster của nhóm mình và Nhà trường sẽ chuẩn bị khung treo chữ X c
+ 3. ĐÚNG [aicongtacSVNCKH-2026#5 tr.2] điểm=11.143 | tham gia nghiên cứu khoa học đạt giải từ cấp Trường trở lên, được hưởng điểm thưởng thành tích nghiên cứu khoa học theo quy định tại Điều 37 của Quyết
+--- vector ---
+ 1.      [aicongtacSVNCKH-2026#7 tr.2] điểm=0.876 | 7, thông tư 45/2020/TT-BGD&ĐT, gồm: − Bản đăng ký tham gia xét tặng giải thưởng dành cho sinh viên – Mẫu 01b; − Ba (03) báo cáo tổng kết đề tài tham g
+ 2.      [aicongtacSVNCKH-2026#2 tr.1] điểm=0.872 | gửi báo cáo kết quả tổ chức Hội nghị cấp đơn vị cho Nhà trường và đề xuất các đề tại dự thi tại Hội nghị cấp Trường, năm học 2025-2026 trước 31/03/202
+ 3.      [aicongtacSVNCKH-2026#6 tr.2] điểm=0.871 | − Thông tin kết quả nghiên cứu đề tài (10 bản in và file điện tử) – Mẫu 2; − Thông tin về sinh viên chịu trách nhiệm chính thực hiện đề tài – Mẫu 3; −
+--- hybrid ---
+ 1.      [aicongtacSVNCKH-2026#7 tr.2] điểm=0.032 | 7, thông tư 45/2020/TT-BGD&ĐT, gồm: − Bản đăng ký tham gia xét tặng giải thưởng dành cho sinh viên – Mẫu 01b; − Ba (03) báo cáo tổng kết đề tài tham g
+ 2.      [aicongtacSVNCKH-2026#4 tr.2] điểm=0.031 | quá 3 phút. − Chuẩn bị nội dung báo cáo poster trên khổ 0,8m x 1,8m. Sinh viên tự in poster của nhóm mình và Nhà trường sẽ chuẩn bị khung treo chữ X c
+ 3. ĐÚNG [aicongtacSVNCKH-2026#5 tr.2] điểm=0.031 | tham gia nghiên cứu khoa học đạt giải từ cấp Trường trở lên, được hưởng điểm thưởng thành tích nghiên cứu khoa học theo quy định tại Điều 37 của Quyết

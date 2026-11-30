@@ -1,0 +1,60 @@
+n = 66 câu (mỗi câu = 1.5 điểm phần trăm). Khoảng tin cậy 95% bằng bootstrap 2000 lần.
+
+Recall@1  bm25    0.727  [0.621; 0.833]
+Recall@1  vector  0.636  [0.515; 0.742]
+Recall@1  hybrid  0.727  [0.621; 0.833]
+
+Recall@3  bm25    0.909  [0.833; 0.970]
+Recall@3  vector  0.894  [0.818; 0.955]
+Recall@3  hybrid  0.985  [0.955; 1.000]
+
+Recall@5  bm25    0.985  [0.955; 1.000]
+Recall@5  vector  1.000  [1.000; 1.000]
+Recall@5  hybrid  0.985  [0.955; 1.000]
+
+MRR       bm25    0.832  [0.763; 0.899]
+MRR       vector  0.773  [0.693; 0.847]
+MRR       hybrid  0.851  [0.790; 0.907]
+
+Chênh lệch ghép đôi (MRR), bootstrap 95%:
+  bm25 - vector: +0.059  [-0.024; +0.151]  -> chưa đủ bằng chứng
+  bm25 - hybrid: -0.019  [-0.074; +0.035]  -> chưa đủ bằng chứng
+  vector - hybrid: -0.078  [-0.152; -0.012]  -> có ý nghĩa
+
+Theo loại câu hỏi (n, Recall@1 / MRR):
+  diễn đạt khác từ         n=17 | bm25 0.71/0.80 | vector 0.53/0.70 | hybrid 0.76/0.85
+  dẫn chiếu                n= 1 | bm25 1.00/1.00 | vector 0.00/0.20 | hybrid 0.00/0.33
+  suy luận                 n= 4 | bm25 1.00/1.00 | vector 0.75/0.81 | hybrid 0.75/0.88
+  số liệu dạng khoảng      n= 4 | bm25 0.00/0.25 | vector 0.75/0.88 | hybrid 0.00/0.50
+  tra cứu                  n=36 | bm25 0.81/0.90 | vector 0.72/0.84 | hybrid 0.81/0.90
+  định danh (số hiệu)      n= 4 | bm25 0.50/0.75 | vector 0.25/0.51 | hybrid 0.75/0.83
+
+Các câu mà phương pháp cho thứ hạng khác nhau (rank của đoạn bằng chứng, - = ngoài top5):
+  q001: bm25=2 vector=2 hybrid=1 | Điểm rèn luyện của sinh viên đại học chính quy UET được chấm theo than
+  q002: bm25=1 vector=3 hybrid=2 | Tổng các mức điểm chuẩn chung của 5 nội dung đánh giá rèn luyện là bao
+  q003: bm25=4 vector=1 hybrid=2 | Sinh viên có điểm rèn luyện 85 thì được xếp loại gì?
+  q007: bm25=1 vector=4 hybrid=2 | Sinh viên nghỉ học có thời hạn vì lý do cá nhân thì có được đánh giá đ
+  q009: bm25=1 vector=2 hybrid=1 | Danh hiệu Sinh viên Xuất sắc yêu cầu điều kiện gì về điểm học phần?
+  q017: bm25=1 vector=3 hybrid=1 | Quy định khen thưởng sinh viên của Trường Đại học Công nghệ có hiệu lự
+  q020: bm25=1 vector=2 hybrid=2 | Video giới thiệu công trình tại hội nghị SVNCKH cấp Trường dài tối đa 
+  q024: bm25=1 vector=5 hybrid=3 | Thông báo SVNCKH của Trường dẫn điều khoản nào để tính điểm thưởng thà
+  q026: bm25=2 vector=1 hybrid=1 | Học viên cao học tại Trường Đại học Công nghệ phải hoàn thành luận văn
+  q027: bm25=2 vector=1 hybrid=1 | Học viên cao học không phải là trợ giảng được Nhà trường hỗ trợ sinh h
+  q035: bm25=2 vector=3 hybrid=2 | Lớp học phần ngoại ngữ bậc đại học có số sinh viên tối thiểu và tối đa
+  q038: bm25=1 vector=2 hybrid=2 | Sinh viên khóa QH2022 có bao lâu để hoàn thành các học phần ngoại ngữ?
+  q040: bm25=1 vector=5 hybrid=1 | ĐHQGHN có công nhận chứng chỉ ngoại ngữ thi online làm minh chứng chuẩ
+  q050: bm25=3 vector=4 hybrid=1 | Điểm học phần ngoại ngữ ở mức nào thì học viên sau đại học được coi là
+  q053: bm25=- vector=2 hybrid=- | Từ khi nhập học, sinh viên (không kể khóa QH-2022) có bao lâu để học x
+  q054: bm25=1 vector=2 hybrid=1 | Đơn vị quản lý học viên sau đại học phải đề nghị mở lớp ngoại ngữ trướ
+  q057: bm25=1 vector=3 hybrid=1 | Bộ môn hoặc khoa chuyên môn kiểm tra tiến độ học tập, nghiên cứu của h
+  q061: bm25=1 vector=5 hybrid=1 | Quy định khen thưởng sinh viên căn cứ vào kết luận cuộc họp của hội đồ
+  q062: bm25=2 vector=5 hybrid=3 | Quy định về công tác thi đua, khen thưởng của ĐHQGHN mà quy định này c
+  q063: bm25=2 vector=3 hybrid=1 | Quy chế Công tác sinh viên của ĐHQGHN được ban hành theo quyết định số
+  q065: bm25=1 vector=2 hybrid=1 | Quy chế đào tạo thạc sĩ của ĐHQGHN được ban hành theo quyết định số mấ
+  q066: bm25=4 vector=1 hybrid=2 | Một sinh viên có 93 điểm rèn luyện thì được xếp loại gì?
+  q067: bm25=4 vector=1 hybrid=2 | Một sinh viên có 72 điểm rèn luyện thì được xếp loại gì?
+  q068: bm25=4 vector=1 hybrid=2 | Một sinh viên có 55 điểm rèn luyện thì được xếp loại gì?
+  q069: bm25=4 vector=2 hybrid=2 | Một sinh viên có 40 điểm rèn luyện thì được xếp loại gì?
+  q070: bm25=1 vector=3 hybrid=2 | Triển lãm poster của hội nghị SVNCKH cấp Trường dự kiến đặt ở đâu?
+  q072: bm25=2 vector=1 hybrid=1 | Bài trình chiếu báo cáo của mỗi đề tài tại hội nghị SVNCKH cấp Trường 
+  q074: bm25=3 vector=5 hybrid=2 | Hồ sơ đề tài dự thi cấp Bộ phải có mấy báo cáo tổng kết đề tài?

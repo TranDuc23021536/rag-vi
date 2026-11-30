@@ -1,10 +1,10 @@
 {
   "bm25": {
-    "Recall@1": 0.8292682926829268,
-    "Recall@3": 0.975609756097561,
-    "Recall@5": 1.0,
-    "MRR": 0.9085365853658537,
-    "n": 41,
+    "Recall@1": 0.7272727272727273,
+    "Recall@3": 0.9090909090909091,
+    "Recall@5": 0.9848484848484849,
+    "MRR": 0.8320707070707072,
+    "n": 66,
     "per_question": [
       {
         "id": "q001",
@@ -169,6 +169,652 @@
       {
         "id": "q041",
         "rank_of_evidence": 1
+      },
+      {
+        "id": "q050",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q051",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q052",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q053",
+        "rank_of_evidence": null
+      },
+      {
+        "id": "q054",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q055",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q056",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q057",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q058",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q059",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q060",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q061",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q062",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q063",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q064",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q065",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q066",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q067",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q068",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q069",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q070",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q071",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q072",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q073",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q074",
+        "rank_of_evidence": 3
+      }
+    ]
+  },
+  "vector": {
+    "Recall@1": 0.6363636363636364,
+    "Recall@3": 0.8939393939393939,
+    "Recall@5": 1.0,
+    "MRR": 0.7727272727272729,
+    "n": 66,
+    "per_question": [
+      {
+        "id": "q001",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q002",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q003",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q004",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q005",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q006",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q007",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q008",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q009",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q010",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q011",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q012",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q013",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q014",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q015",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q016",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q017",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q018",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q019",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q020",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q021",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q022",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q023",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q024",
+        "rank_of_evidence": 5
+      },
+      {
+        "id": "q025",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q026",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q027",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q028",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q029",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q030",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q031",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q032",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q033",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q034",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q035",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q036",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q037",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q038",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q039",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q040",
+        "rank_of_evidence": 5
+      },
+      {
+        "id": "q041",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q050",
+        "rank_of_evidence": 4
+      },
+      {
+        "id": "q051",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q052",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q053",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q054",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q055",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q056",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q057",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q058",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q059",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q060",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q061",
+        "rank_of_evidence": 5
+      },
+      {
+        "id": "q062",
+        "rank_of_evidence": 5
+      },
+      {
+        "id": "q063",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q064",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q065",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q066",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q067",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q068",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q069",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q070",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q071",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q072",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q073",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q074",
+        "rank_of_evidence": 5
+      }
+    ]
+  },
+  "hybrid": {
+    "Recall@1": 0.7272727272727273,
+    "Recall@3": 0.9848484848484849,
+    "Recall@5": 0.9848484848484849,
+    "MRR": 0.851010101010101,
+    "n": 66,
+    "per_question": [
+      {
+        "id": "q001",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q002",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q003",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q004",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q005",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q006",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q007",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q008",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q009",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q010",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q011",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q012",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q013",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q014",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q015",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q016",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q017",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q018",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q019",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q020",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q021",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q022",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q023",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q024",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q025",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q026",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q027",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q028",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q029",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q030",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q031",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q032",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q033",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q034",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q035",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q036",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q037",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q038",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q039",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q040",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q041",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q050",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q051",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q052",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q053",
+        "rank_of_evidence": null
+      },
+      {
+        "id": "q054",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q055",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q056",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q057",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q058",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q059",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q060",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q061",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q062",
+        "rank_of_evidence": 3
+      },
+      {
+        "id": "q063",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q064",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q065",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q066",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q067",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q068",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q069",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q070",
+        "rank_of_evidence": 2
+      },
+      {
+        "id": "q071",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q072",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q073",
+        "rank_of_evidence": 1
+      },
+      {
+        "id": "q074",
+        "rank_of_evidence": 2
       }
     ]
   }

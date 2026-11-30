@@ -1,0 +1,16 @@
+CÂU HỎI q053: Từ khi nhập học, sinh viên (không kể khóa QH-2022) có bao lâu để học xong các môn ngoại ngữ trong chương trình?
+ĐÁP ÁN: Trong 2 năm đầu của khóa học.
+BẰNG CHỨNG: Trong 2 năm đầu của khóa học, sinh viên phải hoàn thành các học phần ngoại ngữ trong CTĐT
+
+--- bm25 ---
+ 1.      [1011#5 tr.2] điểm=15.017 | là hoàn thành các học phần ngoại ngữ khi tích luỹ đủ các học phần bắt buộc và có điểm học phần ở mức đạt theo quy định tại Quy chế 3626. 1.5. CĐR về n
+ 2.      [1011#21 tr.5] điểm=9.250 | qua. 5. Tổ chức thực hiện 5.1. Các đơn vị đào tạo trong ĐHQGHN phối hợp với Trường ĐHNN để thực hiện và phổ biến rộng rãi Hướng dẫn này đến sinh viên,
+ 3.      [1011#2 tr.1] điểm=9.204 | 3638); Đại học Quốc gia Hà Nội (ĐHQGHN) hướng dẫn các đơn vị đào tạo đại học, sau đại học thực hiện công tác tổ chức đào tạo các học phần ngoại ngữ th
+--- vector ---
+ 1.      [1011#5 tr.2] điểm=0.889 | là hoàn thành các học phần ngoại ngữ khi tích luỹ đủ các học phần bắt buộc và có điểm học phần ở mức đạt theo quy định tại Quy chế 3626. 1.5. CĐR về n
+ 2. ĐÚNG [1011#10 tr.3] điểm=0.875 | phần khác đáp ứng nhu cầu của người học và các đơn vị đào tạo trong ĐHQGHN. 2.2. Tổ chức đào tạo 2.2.1. Tổ chức đào tạo ở bậc đại học a) Trường ĐHNN t
+ 3.      [1011#6 tr.2] điểm=0.874 | điểm (theo thang điểm 10). Riêng đối với khóa QH-2022, sinh viên có chứng chỉ ngoại ngữ hợp lệ nộp trước ngày 01/05/2023 để được công nhận tương đương
+--- hybrid ---
+ 1.      [1011#5 tr.2] điểm=0.033 | là hoàn thành các học phần ngoại ngữ khi tích luỹ đủ các học phần bắt buộc và có điểm học phần ở mức đạt theo quy định tại Quy chế 3626. 1.5. CĐR về n
+ 2.      [1011#21 tr.5] điểm=0.032 | qua. 5. Tổ chức thực hiện 5.1. Các đơn vị đào tạo trong ĐHQGHN phối hợp với Trường ĐHNN để thực hiện và phổ biến rộng rãi Hướng dẫn này đến sinh viên,
+ 3.      [1011#2 tr.1] điểm=0.029 | 3638); Đại học Quốc gia Hà Nội (ĐHQGHN) hướng dẫn các đơn vị đào tạo đại học, sau đại học thực hiện công tác tổ chức đào tạo các học phần ngoại ngữ th

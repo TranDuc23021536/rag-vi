@@ -21,7 +21,7 @@ bad = 0
 for _, r in qs.iterrows():
     if int(r["answerable"]) != 1:
         continue
-    src = key(r["source_doc"]) if isinstance(r.get("source_doc"), str) else None
+    srcs = {key(x.strip()) for x in r["source_doc"].split("||")} if isinstance(r.get("source_doc"), str) else None
     for ev_raw in str(r["evidence"]).split("||"):
         ev = squash(ev_raw)
         if not ev:
@@ -29,7 +29,7 @@ for _, r in qs.iterrows():
         hits = [(cid, d) for cid, d, t in text if ev in t]
         if not hits:
             bad += 1; print(f"[KHÔNG THẤY] {r['id']}: {ev_raw.strip()[:90]}")
-        elif src and not any(d == src for _, d in hits):
+        elif srcs and not any(d in srcs for _, d in hits):
             bad += 1; print(f"[SAI FILE] {r['id']}: thấy ở {[h[0] for h in hits[:3]]}, source_doc ghi {r['source_doc']}")
         elif len(hits) > 2:
             print(f"[LẶP {len(hits)} chunk] {r['id']}: {ev_raw.strip()[:70]}")

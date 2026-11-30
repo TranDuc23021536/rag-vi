@@ -1,0 +1,16 @@
+CÂU HỎI q066: Một sinh viên có 93 điểm rèn luyện thì được xếp loại gì?
+ĐÁP ÁN: Xuất sắc (từ 90 đến 100 điểm).
+BẰNG CHỨNG: xuất sắc (từ 90 đến 100 điểm)
+
+--- bm25 ---
+ 1.      [ớng-dẫn-đánh-giá-ĐRL#3 tr.1] điểm=13.212 | 35 đến 49 điểm) và kém (dưới 35 điểm). 7. Một số lưu ý: - Nếu sinh viên bị kỷ luật ở mức khiển trách thì kết quả rèn luyện không vượt quá loại khá. Si
+ 2.      [DHCN_2023_c076747f20#9 tr.3] điểm=13.175 | Danh hiệu “Sinh viên bảo vệ khóa luận/đồ án tốt nghiệp Xuất sắc” được trao cho các sinh viên tốt nghiệp đúng hoặc trước thời hạn đào tạo chuẩn, có kết
+ 3.      [HCN_2023_c076747f20#10 tr.3] điểm=11.871 | Khá trở lên; Không có sinh viên xếp loại học tập và rèn luyện loại Yếu trở xuống (không tính các trường hợp sinh viên đã tự ý nghỉ học/bỏ học hoặc thu
+--- vector ---
+ 1. ĐÚNG [ớng-dẫn-đánh-giá-ĐRL#2 tr.1] điểm=0.852 | …) và sau đó được nhà trường xem xét cho học tiếp. 4. Điểm rèn luyện của học kỳ là tổng điểm đạt được của 5 nội dung đánh giá chi tiết trong phiếu; Đi
+ 2.      [ớng-dẫn-đánh-giá-ĐRL#3 tr.1] điểm=0.848 | 35 đến 49 điểm) và kém (dưới 35 điểm). 7. Một số lưu ý: - Nếu sinh viên bị kỷ luật ở mức khiển trách thì kết quả rèn luyện không vượt quá loại khá. Si
+ 3.      [ớng-dẫn-đánh-giá-ĐRL#4 tr.1] điểm=0.842 | - Sinh viên bị kỷ luật ở mức buộc thôi học không được đánh giá kết quả rèn luyện. - Sinh viên hoàn thành chương trình học và tốt nghiệp chậm so với qu
+--- hybrid ---
+ 1.      [ớng-dẫn-đánh-giá-ĐRL#3 tr.1] điểm=0.033 | 35 đến 49 điểm) và kém (dưới 35 điểm). 7. Một số lưu ý: - Nếu sinh viên bị kỷ luật ở mức khiển trách thì kết quả rèn luyện không vượt quá loại khá. Si
+ 2. ĐÚNG [ớng-dẫn-đánh-giá-ĐRL#2 tr.1] điểm=0.032 | …) và sau đó được nhà trường xem xét cho học tiếp. 4. Điểm rèn luyện của học kỳ là tổng điểm đạt được của 5 nội dung đánh giá chi tiết trong phiếu; Đi
+ 3.      [HCN_2023_c076747f20#10 tr.3] điểm=0.031 | Khá trở lên; Không có sinh viên xếp loại học tập và rèn luyện loại Yếu trở xuống (không tính các trường hợp sinh viên đã tự ý nghỉ học/bỏ học hoặc thu
