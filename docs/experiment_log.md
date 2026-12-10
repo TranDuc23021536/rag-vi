@@ -9,3 +9,16 @@ Ghi ngay sau khi chạy, đừng để đến cuối kỳ.
 - Cấu hình: chunk=150/30, embedding=..., method=...
 - Kết quả: Recall@5=..., MRR=...
 - Nhận xét / lỗi gặp / việc tiếp theo:
+### 2026-11-19 — So sánh BM25, vector, hybrid (66 câu có đáp án)
+- Cấu hình: 94 chunk (150 từ, overlap 30), multilingual-e5-base, top-5, 5 tài liệu
+- BM25: R@1=0.727 R@3=0.909 R@5=0.985 MRR=0.832
+- Vector: R@1=0.636 R@3=0.894 R@5=1.0 MRR=0.773
+- Hybrid (RRF): R@1=0.727 R@3=0.985 R@5=0.985 MRR=0.851
+- Kiểm định ghép đôi (MRR): hybrid hơn vector có ý nghĩa nhưng sát ngưỡng; BM25 so với vector và hybrid chưa đủ bằng chứng
+- Hạn chế: 66 câu chưa độc lập hoàn toàn (nhiều câu cùng một chunk), khoảng tin cậy có thể hẹp hơn thực tế
+
+Phân tích lỗi:
+- q053: kho một chủ đề, từ khóa chung ("ngoại ngữ", "học phần") làm các chunk khó phân biệt; điểm vector gần như phẳng
+- q066 (93 điểm thuộc loại 90-100): BM25 không nối số với khoảng; hybrid RRF trọng số bằng nhau xếp chunk đúng hạng 2
+- q024 (dẫn chiếu Điều 37, QĐ 3079): BM25 đúng; vector xếp lệch sang chunk hồ sơ, kéo hybrid xuống hạng 3
+- Hướng thử: thêm tiêu đề mục vào chunk, trọng số hybrid, reranker  
