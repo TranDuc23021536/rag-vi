@@ -22,3 +22,8 @@ Phân tích lỗi:
 - q066 (93 điểm thuộc loại 90-100): BM25 không nối số với khoảng; hybrid RRF trọng số bằng nhau xếp chunk đúng hạng 2
 - q024 (dẫn chiếu Điều 37, QĐ 3079): BM25 đúng; vector xếp lệch sang chunk hồ sơ, kéo hybrid xuống hạng 3
 - Hướng thử: thêm tiêu đề mục vào chunk, trọng số hybrid, reranker  
+
+### 2026-12-13 — Sinh câu trả lời (hybrid, k=5, gemini-3.5-flash-lite, temperature 0)
+- 78 câu: từ chối đúng 12/12; từ chối sai 2/66 (q053 lỗi truy xuất, q027 lỗi sinh)
+- Có trích nguồn 54/64; trích đúng đoạn 54/54; khớp số liệu 37/49 (chỉ báo thô)
+- Hạn chế: mẫu nhỏ, câu không có đáp án còn dễ, một mô hình một lần chạy; đang chấm tay các câu lệch
