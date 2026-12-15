@@ -34,7 +34,7 @@ for r in recs:
     evs = [sq(e) for e in q["evidence"].split("||") if e.strip()]
     has = lambda cid: any(e in chunks[cid] for e in evs)
     ref = is_refusal(ans)
-    cites = [int(x) for x in re.findall(r"\[(\d+)\]", ans)]
+    cites = [int(x) for grp in re.findall(r"\[([\d,;\s\-–]+)\]", ans) for x in re.findall(r"\d+", grp)]  # nhận cả [2] lẫn [1, 2]
     cites = [c for c in cites if 1 <= c <= len(r["retrieved"])]
     row = dict(id=r["id"], loai=q["qtype"], co_dap_an=q["answerable"], cau_hoi=q["question"], dap_an_chuan=q["answer"],
                tra_loi_mo_hinh=ans, tu_choi=ref, so_trich_nguon=len(set(cites)))

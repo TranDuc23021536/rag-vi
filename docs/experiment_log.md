@@ -27,3 +27,9 @@ Phân tích lỗi:
 - 78 câu: từ chối đúng 12/12; từ chối sai 2/66 (q053 lỗi truy xuất, q027 lỗi sinh)
 - Có trích nguồn 54/64; trích đúng đoạn 54/54; khớp số liệu 37/49 (chỉ báo thô)
 - Hạn chế: mẫu nhỏ, câu không có đáp án còn dễ, một mô hình một lần chạy; đang chấm tay các câu lệch
+
+### 2026-12-13 — Chấm tay kết quả sinh (hybrid, k=5, gemini-3.5-flash-lite)
+- 66 câu có đáp án: 62 Đúng, 2 Một phần (q012, q016), 2 Sai (q027, q053)
+- 12 câu không có đáp án: mô hình từ chối đúng 12/12
+- Chỉ báo khớp số liệu tự động bị báo sai nhiều (12/12 câu "không khớp" đều chấm tay Đúng), không dùng làm độ chính xác
+- Lỗi: q027 do sinh (từ chối dù có bằng chứng), q053 do truy xuất
